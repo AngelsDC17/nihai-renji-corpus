@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      UPSTREAM_OWNER: Renhuai123
+      UPSTREAM_OWNER: cszzy
       UPSTREAM_REPO: nihai-renji-corpus
       BRANCH: main
       REPO: ${{ github.repository }}
